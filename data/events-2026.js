@@ -4264,7 +4264,7 @@ window.CCCHR_METADATA = {
     2027
   ],
   "year": 2026,
-  "refreshedAt": "2026-11-27T19:29:02.068Z",
+  "refreshedAt": "2026-11-28T18:15:00.599Z",
   "totalEvents": 220,
   "sourceCounts": {
     "CCCHR": 170,
@@ -4273,5 +4273,5 @@ window.CCCHR_METADATA = {
     "Carlisle": 11,
     "AACA Local": 2
   },
-  "publishedAt": "2026-11-27T19:29:02.082Z"
+  "publishedAt": "2026-11-28T18:15:00.609Z"
 };
