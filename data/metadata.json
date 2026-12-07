@@ -21,14 +21,14 @@
     2027
   ],
   "year": 2026,
-  "refreshedAt": "2026-12-06T18:43:51.783Z",
-  "totalEvents": 108,
+  "refreshedAt": "2026-12-07T23:49:49.005Z",
+  "totalEvents": 221,
   "sourceCounts": {
-    "CCCHR": 72,
+    "CCCHR": 184,
     "TRAACA": 12,
     "Carlisle": 11,
-    "AACA": 11,
+    "AACA": 12,
     "AACA Local": 2
   },
-  "publishedAt": "2026-12-06T18:43:51.791Z"
+  "publishedAt": "2026-12-07T23:49:49.016Z"
 }

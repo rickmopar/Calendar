@@ -291,7 +291,7 @@
   },
   "shoppingCart": {
     "websiteId": "6162287958ee4e2159a4807d",
-    "created": 1796570407456,
+    "created": 1796686899022,
     "entries": [],
     "shippingLocation": {},
     "taxLineItems": [],
@@ -601,83 +601,11 @@
   "calendarView": false,
   "pagination": {
     "nextPage": true,
-    "nextPageOffset": 1770506219179,
-    "nextPageUrl": "/events?offset=1770506219179",
+    "nextPageOffset": 1781898180945,
+    "nextPageUrl": "/events?offset=1781898180945",
     "pageSize": 30
   },
   "upcoming": [
-    {
-      "id": "6a3c4bc13addd647fa16b4b8",
-      "collectionId": "6162288958ee4e2159a48171",
-      "recordType": 12,
-      "addedOn": 1782336476347,
-      "updatedOn": 1789751924136,
-      "starred": false,
-      "passthrough": false,
-      "tags": [],
-      "categories": [],
-      "workflowState": 1,
-      "publishOn": 1782336476347,
-      "authorId": "5ff615bac053a66d48c1f9c8",
-      "systemDataId": "1700770469456-CBFHYO9IY1Q6HVBMS4CC",
-      "systemDataVariants": "860x295,100w,300w,500w,750w",
-      "systemDataSourceType": "JPG",
-      "filename": "Car Crazy in Tidewater PArtnership logo.jpeg",
-      "mediaFocalPoint": {
-        "x": 0.5,
-        "y": 0.5,
-        "source": 3
-      },
-      "colorData": {
-        "topLeftAverage": "6387c7",
-        "topRightAverage": "afcffb",
-        "bottomLeftAverage": "545556",
-        "bottomRightAverage": "3d4352",
-        "centerAverage": "a0a8b0",
-        "suggestedBgColor": "838c9b"
-      },
-      "urlId": "cheeseburgers-classic-car-cruise-in-smithfield-dec-6",
-      "title": "Cheeseburgers &amp; Classic Car Cruise In (Smithfield) | Dec 6th",
-      "sourceUrl": "https://www.farmerstableofsmithfield.com/",
-      "body": "<div class=\"sqs-layout sqs-grid-12 columns-12\" data-layout-label=\"Post Body\" data-type=\"item\" data-updated-on=\"1782336476348\" id=\"item-6a3c4bc13addd647fa16b4b8\"><div class=\"row sqs-row\"><div class=\"col sqs-col-12 span-12\"><div class=\"sqs-block website-component-block sqs-block-website-component sqs-block-html html-block\" data-block-css=\"[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.html/c0da6867-f0e9-43a8-9424-62e719060104_1087/website.components.html.styles.css&quot;]\" data-block-scripts=\"[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.html/c0da6867-f0e9-43a8-9424-62e719060104_1087/website.components.html.visitor.js&quot;]\" data-block-type=\"1337\" data-definition-name=\"website.components.html\" data-sqsp-block=\"text\" data-website-component-id=\"dd17615a750e5386af37\" id=\"block-dd17615a750e5386af37\"><div class=\"sqs-block-content\"><div class=\"sqs-text-block-container\">\n  \n  <div class=\"sqs-html-content\" data-sqsp-text-block-content><h3 style=\"text-align:center;white-space:pre-wrap;\"> (1st Sun) Cheeseburgers &amp; Classic Car Cruise in</h3><h3 style=\"text-align:center;white-space:pre-wrap;\">Sunday, December 6th | 2-9pm</h3><p style=\"text-align:center;white-space:pre-wrap;\" class=\"\">Hosted by Farmer's Table, 13416 Benns Church Blvd., Smithfield. </p><p style=\"text-align:center;white-space:pre-wrap;\" class=\"\">Cheeseburgers &amp; Classic Cars is a family event open to all automotive enthusiast. We welcome all Classic Cars, Trucks, Motorcycles and Tractors, including show quality restorations to rusty survivors and everything in-between on the 1st Sunday of each month at Cypress creek shopping center! Bring the kids, young and old! no fees or registrations. Please do not park in the front row of the stores - thank you. For outdoor dining, Tailgate, or curbside call 757-357-1717.</p></div>\n\n\n  \n<style id=\"container-styles\">#block-dd17615a750e5386af37 {\n    \n    \n    \n\n\n\n  }\n\n  #block-dd17615a750e5386af37 .sqs-html-content {\n    \n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n\n  #block-dd17615a750e5386af37 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n\n  \n  \n#block-dd17615a750e5386af37 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n\n\n  \n  \n\n  #block-dd17615a750e5386af37 {\n    }\n\n</style>\n\n<style id=\"override-container-styles\">\n    @media screen and (max-width: 767px) {\n          \n            \n\n#block-dd17615a750e5386af37 {\n            \n            }\n        }\n    \n  \n    @media screen and (max-width: 767px) {\n          #block-dd17615a750e5386af37 .sqs-html-content {\n            \n            }\n        }\n    \n  @media screen and (max-width: 767px) {\n          \n          \n\n          \n          \n          \n        }</style>\n<style class=\"transform-overrides-vars\">\n  \n</style>\n\n\n\n\n</div>\n</div></div><div class=\"sqs-block website-component-block sqs-block-website-component sqs-block-button button-block\" data-block-css=\"[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.button/542dab64-779f-40d6-b7cb-e598aa5f89ca_1257/website.components.button.styles.css&quot;]\" data-block-scripts=\"[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.button/542dab64-779f-40d6-b7cb-e598aa5f89ca_1257/website.components.button.visitor.js&quot;]\" data-block-type=\"1337\" data-definition-name=\"website.components.button\" data-sqsp-block=\"button\" data-website-component-id=\"57819dbd3642b91c323c\" id=\"block-57819dbd3642b91c323c\"><div class=\"sqs-block-content\">\n\n\n\n  \n    \n    \n      \n      \n\n\n\n<div\n  class=\"sqs-block-button-container sqs-button-block-container-system_desktop sqs-block-button-container--center \"\n  data-animation-role=\"button\"\n  data-button-size=\"small\"\n  data-button-type=\"tertiary\"\n  \n>\n  <a\n    href=\"https://www.farmerstableofsmithfield.com\"\n    class=\"sqs-block-button-element--small sqs-button-element--tertiary sqs-block-button-element\"\n    data-sqsp-button\n    target=\"_blank\"\n  >\n    View Menu Order Online\n  </a>\n  \n\n\n\n</div>\n\n    \n  \n    \n    \n      \n    \n  \n\n\n<style>\n  #block-57819dbd3642b91c323c {\n    --sqs-block-content-flex: 0;\n  }\n\n  \n  \n    \n      \n      \n    \n      \n      \n        \n      \n    \n  \n</style>\n<style class=\"transform-vars\">\n    #block-57819dbd3642b91c323c {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }\n  </style><style class=\"transform-overrides-vars\">\n  \n</style>\n\n</div></div><div class=\"sqs-block website-component-block sqs-block-website-component sqs-block-horizontalrule horizontalrule-block\" data-block-css=\"[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.horizontalrule/aaef87eb-6660-4f99-911e-3eb48660e916_454/website.components.horizontalrule.styles.css&quot;]\" data-block-scripts=\"[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.horizontalrule/aaef87eb-6660-4f99-911e-3eb48660e916_454/website.components.horizontalrule.visitor.js&quot;]\" data-block-type=\"1337\" data-definition-name=\"website.components.horizontalrule\" data-sqsp-block=\"line\" data-website-component-id=\"a42c3a1557f1f71e4dab\" id=\"block-a42c3a1557f1f71e4dab\"><div class=\"sqs-block-content\">\n<div>\n  <hr />\n  <style class=\"transform-overrides-vars\">\n  \n</style>\n\n  \n\n\n\n</div>\n</div></div><div class=\"sqs-block website-component-block sqs-block-website-component sqs-block-html html-block\" data-block-css=\"[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.html/c0da6867-f0e9-43a8-9424-62e719060104_1087/website.components.html.styles.css&quot;]\" data-block-scripts=\"[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.html/c0da6867-f0e9-43a8-9424-62e719060104_1087/website.components.html.visitor.js&quot;]\" data-block-type=\"1337\" data-definition-name=\"website.components.html\" data-sqsp-block=\"text\" data-website-component-id=\"b2b81dbc09a012e155e4\" id=\"block-b2b81dbc09a012e155e4\"><div class=\"sqs-block-content\"><div class=\"sqs-text-block-container\">\n  \n  <div class=\"sqs-html-content\" data-sqsp-text-block-content><p style=\"text-align:center;white-space:pre-wrap;\" class=\"\"><strong>Listing is provided by our Partnership with Don Pablo presents Car Crazy in Tidewater!</strong></p></div>\n\n\n  \n<style id=\"container-styles\">#block-b2b81dbc09a012e155e4 {\n    \n    \n    \n\n\n\n  }\n\n  #block-b2b81dbc09a012e155e4 .sqs-html-content {\n    \n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n\n  #block-b2b81dbc09a012e155e4 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n\n  \n  \n#block-b2b81dbc09a012e155e4 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n\n\n  \n  \n\n  #block-b2b81dbc09a012e155e4 {\n    }\n\n</style>\n\n<style id=\"override-container-styles\">\n    @media screen and (max-width: 767px) {\n          \n            \n\n#block-b2b81dbc09a012e155e4 {\n            \n            }\n        }\n    \n  \n    @media screen and (max-width: 767px) {\n          #block-b2b81dbc09a012e155e4 .sqs-html-content {\n            \n            }\n        }\n    \n  @media screen and (max-width: 767px) {\n          \n          \n\n          \n          \n          \n        }</style>\n<style class=\"transform-overrides-vars\">\n  \n</style>\n\n\n\n\n</div>\n</div></div><div class=\"sqs-block website-component-block sqs-block-website-component sqs-block-image image-block\" data-block-css=\"[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.imageLayout/f061e849-9b76-414b-8072-9c594f514a68_331/website.components.imageLayout.styles.css&quot;]\" data-block-scripts=\"[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.imageLayout/f061e849-9b76-414b-8072-9c594f514a68_331/website.components.imageLayout.visitor.js&quot;]\" data-block-type=\"1337\" data-definition-name=\"website.components.imageLayout\" data-sqsp-block=\"image-classic\" data-website-component-id=\"cae353819f5c3dfd5a1f\" id=\"block-cae353819f5c3dfd5a1f\"><div class=\"sqs-block-content\">\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n  \n  \n    \n  <div\n    class=\"\n      image-block-outer-wrapper\n      layout-caption-below\n      design-layout-inline\n      combination-animation-none\n      individual-animation-none\n      individual-text-animation-none\n    \"\n    data-test=\"image-block-inline-outer-wrapper\"\n    data-sqsp-image-classic-block-layout=\"inline\"\n    style=\"--image-component-focal-point: 50% 50%;--image-component-object-fit: cover;\"\n  >\n\n    \n\n    \n\n    \n      <figure\n        class=\"sqs-block-image-figure intrinsic\"\n        style=\"max-width:860px;\"\n      >\n        \n      \n        \n          \n      <div\n        \n        \n        class=\"image-block-wrapper\"\n        data-animation-role=\"image\"\n        \n  \n\n      >\n        <div\n          data-sqsp-image-classic-block-image-container\n          class=\"sqs-image-shape-container-element js-image-container\n            \n            \n          \"\n          \n          style=\"\n            position: relative;\n            padding-bottom:34.30232620239258%;\n            overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);\n          \"\n        >\n          \n          \n          \n          \n          \n          \n          <img data-stretch=\"false\"\n  data-src=\"https://images.squarespace-cdn.com/content/v1/6162287958ee4e2159a4807d/c58d22c0-b8f6-4b59-a55a-6326129d248f/Car+Crazy+in+Tidewater+PArtnership+logo.jpeg\"\n  data-image=\"https://images.squarespace-cdn.com/content/v1/6162287958ee4e2159a4807d/c58d22c0-b8f6-4b59-a55a-6326129d248f/Car+Crazy+in+Tidewater+PArtnership+logo.jpeg\"\n  data-image-dimensions=\"860x295\"\n  data-image-focal-point=\"0.5,0.5\"\n  data-sqsp-image-classic-block-image\n  alt=\"\"\n  data-licensed-asset-preview=\"false\"\n  data-load=\"false\" elementtiming=\"system-image-block\" src=\"https://images.squarespace-cdn.com/content/v1/6162287958ee4e2159a4807d/c58d22c0-b8f6-4b59-a55a-6326129d248f/Car+Crazy+in+Tidewater+PArtnership+logo.jpeg\" width=\"860\" height=\"295\" alt=\"\" sizes=\"auto, (max-width: 640px) 100vw, (max-width: 767px) 100.00vw, 100.00vw\" style=\"display:block;object-position: var(--image-component-focal-point);object-fit: var(--image-component-object-fit);\" srcset=\"https://images.squarespace-cdn.com/content/v1/6162287958ee4e2159a4807d/c58d22c0-b8f6-4b59-a55a-6326129d248f/Car+Crazy+in+Tidewater+PArtnership+logo.jpeg?format=100w 100w, https://images.squarespace-cdn.com/content/v1/6162287958ee4e2159a4807d/c58d22c0-b8f6-4b59-a55a-6326129d248f/Car+Crazy+in+Tidewater+PArtnership+logo.jpeg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/6162287958ee4e2159a4807d/c58d22c0-b8f6-4b59-a55a-6326129d248f/Car+Crazy+in+Tidewater+PArtnership+logo.jpeg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/6162287958ee4e2159a4807d/c58d22c0-b8f6-4b59-a55a-6326129d248f/Car+Crazy+in+Tidewater+PArtnership+logo.jpeg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/6162287958ee4e2159a4807d/c58d22c0-b8f6-4b59-a55a-6326129d248f/Car+Crazy+in+Tidewater+PArtnership+logo.jpeg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/6162287958ee4e2159a4807d/c58d22c0-b8f6-4b59-a55a-6326129d248f/Car+Crazy+in+Tidewater+PArtnership+logo.jpeg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/6162287958ee4e2159a4807d/c58d22c0-b8f6-4b59-a55a-6326129d248f/Car+Crazy+in+Tidewater+PArtnership+logo.jpeg?format=2500w 2500w\" loading=\"lazy\" decoding=\"async\" data-loader=\"sqs\" data-image-component=\"1.0.1\">\n        </div>\n      </div>\n    \n        \n      \n\n      \n        <figcaption\n          data-sqsp-image-classic-block-caption-container\n          \n          class=\"image-caption-wrapper\"\n        >\n          <div class=\"image-caption\"></div>\n        </figcaption>\n      \n    \n      </figure>\n    \n\n    \n\n\n  </div>\n\n  \n\n</div></div></div></div></div>",
-      "excerpt": "",
-      "location": {
-        "mapZoom": 12,
-        "mapLat": 36.953674,
-        "mapLng": -76.60234919999999,
-        "markerLat": 36.953674,
-        "markerLng": -76.60234919999999,
-        "addressTitle": "Farmer&#39;s Table",
-        "addressLine1": "13416 Benns Church Blvd.",
-        "addressLine2": "Smithfield, VA",
-        "addressCountry": "United States"
-      },
-      "customContent": null,
-      "likeCount": 0,
-      "commentCount": 0,
-      "publicCommentCount": 0,
-      "commentState": 2,
-      "unsaved": false,
-      "fullUrl": "/events/cheeseburgers-classic-car-cruise-in-smithfield-dec-6",
-      "assetUrl": "https://images.squarespace-cdn.com/content/v1/6162287958ee4e2159a4807d/1700770469456-CBFHYO9IY1Q6HVBMS4CC/Car+Crazy+in+Tidewater+PArtnership+logo.jpeg",
-      "contentType": "image/jpeg",
-      "structuredContent": {
-        "_type": "CalendarEvent",
-        "startDate": 1796583600470,
-        "endDate": 1796608800470
-      },
-      "startDate": 1796583600470,
-      "endDate": 1796608800470,
-      "items": [],
-      "pushedServices": {},
-      "pendingPushedServices": {},
-      "seoData": {
-        "seoTitle": "Cheeseburgers & Classic Car Cruise In (Smithfield) | Dec 6th",
-        "seoHidden": false
-      },
-      "originalSize": "860x295",
-      "recordTypeLabel": "event"
-    },
     {
       "id": "6b09d547f2f3a6541e88c545",
       "collectionId": "6162288958ee4e2159a48171",
@@ -2251,6 +2179,78 @@
     }
   ],
   "past": [
+    {
+      "id": "6a3c4bc13addd647fa16b4b8",
+      "collectionId": "6162288958ee4e2159a48171",
+      "recordType": 12,
+      "addedOn": 1782336476347,
+      "updatedOn": 1789751924136,
+      "starred": false,
+      "passthrough": false,
+      "tags": [],
+      "categories": [],
+      "workflowState": 1,
+      "publishOn": 1782336476347,
+      "authorId": "5ff615bac053a66d48c1f9c8",
+      "systemDataId": "1700770469456-CBFHYO9IY1Q6HVBMS4CC",
+      "systemDataVariants": "860x295,100w,300w,500w,750w",
+      "systemDataSourceType": "JPG",
+      "filename": "Car Crazy in Tidewater PArtnership logo.jpeg",
+      "mediaFocalPoint": {
+        "x": 0.5,
+        "y": 0.5,
+        "source": 3
+      },
+      "colorData": {
+        "topLeftAverage": "6387c7",
+        "topRightAverage": "afcffb",
+        "bottomLeftAverage": "545556",
+        "bottomRightAverage": "3d4352",
+        "centerAverage": "a0a8b0",
+        "suggestedBgColor": "838c9b"
+      },
+      "urlId": "cheeseburgers-classic-car-cruise-in-smithfield-dec-6",
+      "title": "Cheeseburgers &amp; Classic Car Cruise In (Smithfield) | Dec 6th",
+      "sourceUrl": "https://www.farmerstableofsmithfield.com/",
+      "body": "<div class=\"sqs-layout sqs-grid-12 columns-12\" data-layout-label=\"Post Body\" data-type=\"item\" data-updated-on=\"1782336476348\" id=\"item-6a3c4bc13addd647fa16b4b8\"><div class=\"row sqs-row\"><div class=\"col sqs-col-12 span-12\"><div class=\"sqs-block website-component-block sqs-block-website-component sqs-block-html html-block\" data-block-css=\"[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.html/c0da6867-f0e9-43a8-9424-62e719060104_1087/website.components.html.styles.css&quot;]\" data-block-scripts=\"[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.html/c0da6867-f0e9-43a8-9424-62e719060104_1087/website.components.html.visitor.js&quot;]\" data-block-type=\"1337\" data-definition-name=\"website.components.html\" data-sqsp-block=\"text\" data-website-component-id=\"dd17615a750e5386af37\" id=\"block-dd17615a750e5386af37\"><div class=\"sqs-block-content\"><div class=\"sqs-text-block-container\">\n  \n  <div class=\"sqs-html-content\" data-sqsp-text-block-content><h3 style=\"text-align:center;white-space:pre-wrap;\"> (1st Sun) Cheeseburgers &amp; Classic Car Cruise in</h3><h3 style=\"text-align:center;white-space:pre-wrap;\">Sunday, December 6th | 2-9pm</h3><p style=\"text-align:center;white-space:pre-wrap;\" class=\"\">Hosted by Farmer's Table, 13416 Benns Church Blvd., Smithfield. </p><p style=\"text-align:center;white-space:pre-wrap;\" class=\"\">Cheeseburgers &amp; Classic Cars is a family event open to all automotive enthusiast. We welcome all Classic Cars, Trucks, Motorcycles and Tractors, including show quality restorations to rusty survivors and everything in-between on the 1st Sunday of each month at Cypress creek shopping center! Bring the kids, young and old! no fees or registrations. Please do not park in the front row of the stores - thank you. For outdoor dining, Tailgate, or curbside call 757-357-1717.</p></div>\n\n\n  \n<style id=\"container-styles\">#block-dd17615a750e5386af37 {\n    \n    \n    \n\n\n\n  }\n\n  #block-dd17615a750e5386af37 .sqs-html-content {\n    \n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n\n  #block-dd17615a750e5386af37 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n\n  \n  \n#block-dd17615a750e5386af37 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n\n\n  \n  \n\n  #block-dd17615a750e5386af37 {\n    }\n\n</style>\n\n<style id=\"override-container-styles\">\n    @media screen and (max-width: 767px) {\n          \n            \n\n#block-dd17615a750e5386af37 {\n            \n            }\n        }\n    \n  \n    @media screen and (max-width: 767px) {\n          #block-dd17615a750e5386af37 .sqs-html-content {\n            \n            }\n        }\n    \n  @media screen and (max-width: 767px) {\n          \n          \n\n          \n          \n          \n        }</style>\n<style class=\"transform-overrides-vars\">\n  \n</style>\n\n\n\n\n</div>\n</div></div><div class=\"sqs-block website-component-block sqs-block-website-component sqs-block-button button-block\" data-block-css=\"[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.button/542dab64-779f-40d6-b7cb-e598aa5f89ca_1257/website.components.button.styles.css&quot;]\" data-block-scripts=\"[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.button/542dab64-779f-40d6-b7cb-e598aa5f89ca_1257/website.components.button.visitor.js&quot;]\" data-block-type=\"1337\" data-definition-name=\"website.components.button\" data-sqsp-block=\"button\" data-website-component-id=\"57819dbd3642b91c323c\" id=\"block-57819dbd3642b91c323c\"><div class=\"sqs-block-content\">\n\n\n\n  \n    \n    \n      \n      \n\n\n\n<div\n  class=\"sqs-block-button-container sqs-button-block-container-system_desktop sqs-block-button-container--center \"\n  data-animation-role=\"button\"\n  data-button-size=\"small\"\n  data-button-type=\"tertiary\"\n  \n>\n  <a\n    href=\"https://www.farmerstableofsmithfield.com\"\n    class=\"sqs-block-button-element--small sqs-button-element--tertiary sqs-block-button-element\"\n    data-sqsp-button\n    target=\"_blank\"\n  >\n    View Menu Order Online\n  </a>\n  \n\n\n\n</div>\n\n    \n  \n    \n    \n      \n    \n  \n\n\n<style>\n  #block-57819dbd3642b91c323c {\n    --sqs-block-content-flex: 0;\n  }\n\n  \n  \n    \n      \n      \n    \n      \n      \n        \n      \n    \n  \n</style>\n<style class=\"transform-vars\">\n    #block-57819dbd3642b91c323c {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }\n  </style><style class=\"transform-overrides-vars\">\n  \n</style>\n\n</div></div><div class=\"sqs-block website-component-block sqs-block-website-component sqs-block-horizontalrule horizontalrule-block\" data-block-css=\"[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.horizontalrule/aaef87eb-6660-4f99-911e-3eb48660e916_454/website.components.horizontalrule.styles.css&quot;]\" data-block-scripts=\"[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.horizontalrule/aaef87eb-6660-4f99-911e-3eb48660e916_454/website.components.horizontalrule.visitor.js&quot;]\" data-block-type=\"1337\" data-definition-name=\"website.components.horizontalrule\" data-sqsp-block=\"line\" data-website-component-id=\"a42c3a1557f1f71e4dab\" id=\"block-a42c3a1557f1f71e4dab\"><div class=\"sqs-block-content\">\n<div>\n  <hr />\n  <style class=\"transform-overrides-vars\">\n  \n</style>\n\n  \n\n\n\n</div>\n</div></div><div class=\"sqs-block website-component-block sqs-block-website-component sqs-block-html html-block\" data-block-css=\"[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.html/c0da6867-f0e9-43a8-9424-62e719060104_1087/website.components.html.styles.css&quot;]\" data-block-scripts=\"[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.html/c0da6867-f0e9-43a8-9424-62e719060104_1087/website.components.html.visitor.js&quot;]\" data-block-type=\"1337\" data-definition-name=\"website.components.html\" data-sqsp-block=\"text\" data-website-component-id=\"b2b81dbc09a012e155e4\" id=\"block-b2b81dbc09a012e155e4\"><div class=\"sqs-block-content\"><div class=\"sqs-text-block-container\">\n  \n  <div class=\"sqs-html-content\" data-sqsp-text-block-content><p style=\"text-align:center;white-space:pre-wrap;\" class=\"\"><strong>Listing is provided by our Partnership with Don Pablo presents Car Crazy in Tidewater!</strong></p></div>\n\n\n  \n<style id=\"container-styles\">#block-b2b81dbc09a012e155e4 {\n    \n    \n    \n\n\n\n  }\n\n  #block-b2b81dbc09a012e155e4 .sqs-html-content {\n    \n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n\n  #block-b2b81dbc09a012e155e4 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n\n  \n  \n#block-b2b81dbc09a012e155e4 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n\n\n  \n  \n\n  #block-b2b81dbc09a012e155e4 {\n    }\n\n</style>\n\n<style id=\"override-container-styles\">\n    @media screen and (max-width: 767px) {\n          \n            \n\n#block-b2b81dbc09a012e155e4 {\n            \n            }\n        }\n    \n  \n    @media screen and (max-width: 767px) {\n          #block-b2b81dbc09a012e155e4 .sqs-html-content {\n            \n            }\n        }\n    \n  @media screen and (max-width: 767px) {\n          \n          \n\n          \n          \n          \n        }</style>\n<style class=\"transform-overrides-vars\">\n  \n</style>\n\n\n\n\n</div>\n</div></div><div class=\"sqs-block website-component-block sqs-block-website-component sqs-block-image image-block\" data-block-css=\"[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.imageLayout/f061e849-9b76-414b-8072-9c594f514a68_331/website.components.imageLayout.styles.css&quot;]\" data-block-scripts=\"[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.imageLayout/f061e849-9b76-414b-8072-9c594f514a68_331/website.components.imageLayout.visitor.js&quot;]\" data-block-type=\"1337\" data-definition-name=\"website.components.imageLayout\" data-sqsp-block=\"image-classic\" data-website-component-id=\"cae353819f5c3dfd5a1f\" id=\"block-cae353819f5c3dfd5a1f\"><div class=\"sqs-block-content\">\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n  \n  \n    \n  <div\n    class=\"\n      image-block-outer-wrapper\n      layout-caption-below\n      design-layout-inline\n      combination-animation-none\n      individual-animation-none\n      individual-text-animation-none\n    \"\n    data-test=\"image-block-inline-outer-wrapper\"\n    data-sqsp-image-classic-block-layout=\"inline\"\n    style=\"--image-component-focal-point: 50% 50%;--image-component-object-fit: cover;\"\n  >\n\n    \n\n    \n\n    \n      <figure\n        class=\"sqs-block-image-figure intrinsic\"\n        style=\"max-width:860px;\"\n      >\n        \n      \n        \n          \n      <div\n        \n        \n        class=\"image-block-wrapper\"\n        data-animation-role=\"image\"\n        \n  \n\n      >\n        <div\n          data-sqsp-image-classic-block-image-container\n          class=\"sqs-image-shape-container-element js-image-container\n            \n            \n          \"\n          \n          style=\"\n            position: relative;\n            padding-bottom:34.30232620239258%;\n            overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);\n          \"\n        >\n          \n          \n          \n          \n          \n          \n          <img data-stretch=\"false\"\n  data-src=\"https://images.squarespace-cdn.com/content/v1/6162287958ee4e2159a4807d/c58d22c0-b8f6-4b59-a55a-6326129d248f/Car+Crazy+in+Tidewater+PArtnership+logo.jpeg\"\n  data-image=\"https://images.squarespace-cdn.com/content/v1/6162287958ee4e2159a4807d/c58d22c0-b8f6-4b59-a55a-6326129d248f/Car+Crazy+in+Tidewater+PArtnership+logo.jpeg\"\n  data-image-dimensions=\"860x295\"\n  data-image-focal-point=\"0.5,0.5\"\n  data-sqsp-image-classic-block-image\n  alt=\"\"\n  data-licensed-asset-preview=\"false\"\n  data-load=\"false\" elementtiming=\"system-image-block\" src=\"https://images.squarespace-cdn.com/content/v1/6162287958ee4e2159a4807d/c58d22c0-b8f6-4b59-a55a-6326129d248f/Car+Crazy+in+Tidewater+PArtnership+logo.jpeg\" width=\"860\" height=\"295\" alt=\"\" sizes=\"auto, (max-width: 640px) 100vw, (max-width: 767px) 100.00vw, 100.00vw\" style=\"display:block;object-position: var(--image-component-focal-point);object-fit: var(--image-component-object-fit);\" srcset=\"https://images.squarespace-cdn.com/content/v1/6162287958ee4e2159a4807d/c58d22c0-b8f6-4b59-a55a-6326129d248f/Car+Crazy+in+Tidewater+PArtnership+logo.jpeg?format=100w 100w, https://images.squarespace-cdn.com/content/v1/6162287958ee4e2159a4807d/c58d22c0-b8f6-4b59-a55a-6326129d248f/Car+Crazy+in+Tidewater+PArtnership+logo.jpeg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/6162287958ee4e2159a4807d/c58d22c0-b8f6-4b59-a55a-6326129d248f/Car+Crazy+in+Tidewater+PArtnership+logo.jpeg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/6162287958ee4e2159a4807d/c58d22c0-b8f6-4b59-a55a-6326129d248f/Car+Crazy+in+Tidewater+PArtnership+logo.jpeg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/6162287958ee4e2159a4807d/c58d22c0-b8f6-4b59-a55a-6326129d248f/Car+Crazy+in+Tidewater+PArtnership+logo.jpeg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/6162287958ee4e2159a4807d/c58d22c0-b8f6-4b59-a55a-6326129d248f/Car+Crazy+in+Tidewater+PArtnership+logo.jpeg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/6162287958ee4e2159a4807d/c58d22c0-b8f6-4b59-a55a-6326129d248f/Car+Crazy+in+Tidewater+PArtnership+logo.jpeg?format=2500w 2500w\" loading=\"lazy\" decoding=\"async\" data-loader=\"sqs\" data-image-component=\"1.0.1\">\n        </div>\n      </div>\n    \n        \n      \n\n      \n        <figcaption\n          data-sqsp-image-classic-block-caption-container\n          \n          class=\"image-caption-wrapper\"\n        >\n          <div class=\"image-caption\"></div>\n        </figcaption>\n      \n    \n      </figure>\n    \n\n    \n\n\n  </div>\n\n  \n\n</div></div></div></div></div>",
+      "excerpt": "",
+      "location": {
+        "mapZoom": 12,
+        "mapLat": 36.953674,
+        "mapLng": -76.60234919999999,
+        "markerLat": 36.953674,
+        "markerLng": -76.60234919999999,
+        "addressTitle": "Farmer&#39;s Table",
+        "addressLine1": "13416 Benns Church Blvd.",
+        "addressLine2": "Smithfield, VA",
+        "addressCountry": "United States"
+      },
+      "customContent": null,
+      "likeCount": 0,
+      "commentCount": 0,
+      "publicCommentCount": 0,
+      "commentState": 2,
+      "unsaved": false,
+      "fullUrl": "/events/cheeseburgers-classic-car-cruise-in-smithfield-dec-6",
+      "assetUrl": "https://images.squarespace-cdn.com/content/v1/6162287958ee4e2159a4807d/1700770469456-CBFHYO9IY1Q6HVBMS4CC/Car+Crazy+in+Tidewater+PArtnership+logo.jpeg",
+      "contentType": "image/jpeg",
+      "structuredContent": {
+        "_type": "CalendarEvent",
+        "startDate": 1796583600470,
+        "endDate": 1796608800470
+      },
+      "startDate": 1796583600470,
+      "endDate": 1796608800470,
+      "items": [],
+      "pushedServices": {},
+      "pendingPushedServices": {},
+      "seoData": {
+        "seoTitle": "Cheeseburgers & Classic Car Cruise In (Smithfield) | Dec 6th",
+        "seoHidden": false
+      },
+      "originalSize": "860x295",
+      "recordTypeLabel": "event"
+    },
     {
       "id": "6b09d26cfd5e3954b3cc3af6",
       "collectionId": "6162288958ee4e2159a48171",
@@ -4282,64 +4282,6 @@
         "seoHidden": false
       },
       "originalSize": "312x157",
-      "recordTypeLabel": "event"
-    },
-    {
-      "id": "6987c75f76e2eb73e7cfe766",
-      "collectionId": "6162288958ee4e2159a48171",
-      "recordType": 12,
-      "addedOn": 1770506219179,
-      "updatedOn": 1789751912561,
-      "starred": false,
-      "passthrough": false,
-      "tags": [],
-      "categories": [],
-      "workflowState": 1,
-      "publishOn": 1770506219179,
-      "authorId": "5ff615bac053a66d48c1f9c8",
-      "mediaFocalPoint": {
-        "x": 0.5,
-        "y": 0.5,
-        "source": 3
-      },
-      "urlId": "trunk-or-treat-classics-and-customs-cruise-in-oct-24",
-      "title": "Trunk or Treat &amp; Classics and Customs Cruise In | Oct. 24th",
-      "sourceUrl": "https://www.facebook.com/events/1555562588860474/",
-      "body": "<div class=\"sqs-layout sqs-grid-12 columns-12\" data-layout-label=\"Post Body\" data-type=\"item\" data-updated-on=\"1770506219183\" id=\"item-6987c75f76e2eb73e7cfe766\"><div class=\"row sqs-row\"><div class=\"col sqs-col-12 span-12\"><div class=\"sqs-block website-component-block sqs-block-website-component sqs-block-html html-block\" data-block-css=\"[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.html/c0da6867-f0e9-43a8-9424-62e719060104_1087/website.components.html.styles.css&quot;]\" data-block-scripts=\"[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.html/c0da6867-f0e9-43a8-9424-62e719060104_1087/website.components.html.visitor.js&quot;]\" data-block-type=\"1337\" data-definition-name=\"website.components.html\" data-sqsp-block=\"text\" data-website-component-id=\"22646e2c9601d23623d1\" id=\"block-22646e2c9601d23623d1\"><div class=\"sqs-block-content\"><div class=\"sqs-text-block-container\">\n  \n  <div class=\"sqs-html-content\" data-sqsp-text-block-content><h3 style=\"text-align:center;white-space:pre-wrap;\">Trunk or Treat &amp; Classics and Customs Cruise In</h3><h3 style=\"text-align:center;white-space:pre-wrap;\">Saturday, October 24th | 3p-6p</h3><p style=\"text-align:center;white-space:pre-wrap;\" class=\"\">Bring the kids and join us for this Trunk or Treat event combined with the Classics and Customs Cruise In at Landstown Commons. This is a very popular and highly successful event.</p><p style=\"text-align:center;white-space:pre-wrap;\" class=\"\">Thanks to all of our hosting clubs:<br>7 Cities Camaro Club<br>Beachcombers Corvette Club<br>Virginia Chevy Lovers<br>Rollin' with the Knights</p><p style=\"text-align:center;white-space:pre-wrap;\" class=\"\">We will have community services onsite!</p><p style=\"text-align:center;white-space:pre-wrap;\" class=\"\">Participants are encouraged to bring lots of candy for the ghouls, goblins, princesses, and heroes working the lot!</p><p style=\"text-align:center;white-space:pre-wrap;\" class=\"\">DJVinlo with DVC Entertainment will be there spinning the Halloween tunes, Sponsors and Vendors on-site, along with 757 Auto Events and Sinclair Communications.</p><p style=\"text-align:center;white-space:pre-wrap;\" class=\"\">Car entry is from 3 PM till 4 PM! $3 charitable donation at entry. BRING LOTS OF CANDY OR GOODIES! Trunk or Treat is from 4 to 6 pm and no vehicles will be permitted to come or go during that time.</p></div>\n\n\n  \n<style id=\"container-styles\">#block-22646e2c9601d23623d1 {\n    \n    \n    \n\n\n\n  }\n\n  #block-22646e2c9601d23623d1 .sqs-html-content {\n    \n    --tweak-text-block-padding: initial;\n}\n\n  #block-22646e2c9601d23623d1 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n\n  \n  \n\n\n\n  \n  \n\n  #block-22646e2c9601d23623d1 {\n    }\n\n</style>\n\n<style id=\"override-container-styles\">\n    @media screen and (max-width: 767px) {\n          \n            \n\n#block-22646e2c9601d23623d1 {\n            \n            }\n        }\n    \n  \n    @media screen and (max-width: 767px) {\n          #block-22646e2c9601d23623d1 .sqs-html-content {\n            \n            }\n        }\n    \n  @media screen and (max-width: 767px) {\n          \n          \n\n          \n          \n          \n        }</style>\n<style class=\"transform-overrides-vars\">\n  \n</style>\n\n\n\n\n</div>\n</div></div><div class=\"sqs-block website-component-block sqs-block-website-component sqs-block-button button-block\" data-block-css=\"[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.button/542dab64-779f-40d6-b7cb-e598aa5f89ca_1257/website.components.button.styles.css&quot;]\" data-block-scripts=\"[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.button/542dab64-779f-40d6-b7cb-e598aa5f89ca_1257/website.components.button.visitor.js&quot;]\" data-block-type=\"1337\" data-definition-name=\"website.components.button\" data-sqsp-block=\"button\" data-website-component-id=\"b22779dd78b8c30a1b8a\" id=\"block-b22779dd78b8c30a1b8a\"><div class=\"sqs-block-content\">\n\n\n\n  \n    \n    \n      \n      \n\n\n\n<div\n  class=\"sqs-block-button-container sqs-button-block-container-system_desktop sqs-block-button-container--center \"\n  data-animation-role=\"button\"\n  data-button-size=\"small\"\n  data-button-type=\"tertiary\"\n  \n>\n  <a\n    href=\"https://www.facebook.com/events/776627858318258/\"\n    class=\"sqs-block-button-element--small sqs-button-element--tertiary sqs-block-button-element\"\n    data-sqsp-button\n    target=\"_blank\"\n  >\n    More Info\n  </a>\n  \n\n\n\n</div>\n\n    \n  \n    \n    \n      \n    \n  \n\n\n<style>\n  #block-b22779dd78b8c30a1b8a {\n    --sqs-block-content-flex: 0;\n  }\n\n  \n  \n    \n      \n      \n    \n      \n      \n        \n      \n    \n  \n</style>\n<style class=\"transform-overrides-vars\">\n  \n</style>\n\n</div></div></div></div></div>",
-      "excerpt": "",
-      "location": {
-        "mapLat": 36.7751762,
-        "mapLng": -76.086326,
-        "markerLat": 36.7751762,
-        "markerLng": -76.086326,
-        "addressTitle": "Landstown Commons Shopping Center",
-        "addressLine1": "3312 Princess Anne Road",
-        "addressLine2": "Virginia Beach, VA, 23456",
-        "addressCountry": "United States"
-      },
-      "customContent": null,
-      "likeCount": 0,
-      "commentCount": 0,
-      "publicCommentCount": 0,
-      "commentState": 2,
-      "unsaved": false,
-      "fullUrl": "/events/trunk-or-treat-classics-and-customs-cruise-in-oct-24",
-      "assetUrl": "https://static1.squarespace.com/static/6162287958ee4e2159a4807d/6162288958ee4e2159a48171/6987c75f76e2eb73e7cfe766/1789751912561/",
-      "contentType": "text/html",
-      "structuredContent": {
-        "_type": "CalendarEvent",
-        "startDate": 1792868400806,
-        "endDate": 1792879200806
-      },
-      "startDate": 1792868400806,
-      "endDate": 1792879200806,
-      "items": [],
-      "pushedServices": {},
-      "pendingPushedServices": {},
-      "seoData": {
-        "seoTitle": "Trunk or Treat & Classics and Customs Cruise In | Oct. 24th",
-        "seoHidden": false
-      },
       "recordTypeLabel": "event"
     }
   ],
