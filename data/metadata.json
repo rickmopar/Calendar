@@ -14,7 +14,8 @@
   "carlisleSourceCalendar": "https://carlisleevents.com/events",
   "facebookSourceCalendar": "https://www.facebook.com/ccchr/events",
   "sourceNotes": {
-    "Facebook": "Linked as a source page; Facebook does not expose public event records to the refresh script without an authenticated API or browser session."
+    "Facebook": "Linked as a source page; Facebook does not expose public event records to the refresh script without an authenticated API or browser session.",
+    "TRAACA": "March 12/13 imports as March 12–13, 2027. May 2027 dinner meeting has no published day and is omitted until dated."
   },
   "years": [
     2026,
@@ -22,13 +23,13 @@
   ],
   "year": 2026,
   "refreshedAt": "2026-12-14T01:55:26.512Z",
-  "totalEvents": 196,
+  "totalEvents": 197,
   "sourceCounts": {
     "CCCHR": 159,
-    "TRAACA": 12,
+    "TRAACA": 13,
     "Carlisle": 11,
     "AACA": 12,
     "AACA Local": 2
   },
-  "publishedAt": "2026-12-14T01:55:26.521Z"
+  "publishedAt": "2026-12-14T03:20:48.222Z"
 }

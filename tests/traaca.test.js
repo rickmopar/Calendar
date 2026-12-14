@@ -14,3 +14,10 @@ test('2027 headings do not inherit December 2026',()=>{
 test('unknown years are not inferred',()=>{
  assert.equal(parseTraacaEvents('<p><b>DECEMBER</b></p><li><b>3 - Chili Cookoff</b></li>').length,0);
 });
+
+test('slash-separated Swap Meet dates preserve both days',()=>{
+ const events=parseTraacaEvents('<p><b>MARCH 2027</b></p><li>12/13 - TRAACA Swap Meet - (Nansemond/Suffolk Academy)</li>');
+ assert.equal(events.length,1);
+ assert.equal(events[0].startDate.slice(0,10),'2027-03-12');
+ assert.equal(events[0].endDate.slice(0,10),'2027-03-13');
+});

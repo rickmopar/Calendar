@@ -442,7 +442,7 @@ function parseTraacaTime(text) {
 }
 
 function parseTraacaRange(value, currentMonth) {
-  const match = stripTags(value).match(/^(\d{1,2})(?:\s*-\s*(\d{1,2}))?\s*-\s*(.+)$/);
+  const match = stripTags(value).match(/^(\d{1,2})(?:\s*[-/]\s*(\d{1,2}))?\s*-\s*(.+)$/);
   if (!match || currentMonth === undefined) return null;
   return {
     startDay: Number(match[1]),
