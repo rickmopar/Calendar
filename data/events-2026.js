@@ -3212,8 +3212,8 @@ window.CCCHR_EVENTS_2026 = [
     "venue": "AACA National Shows and Tours",
     "address": "Melbourne, FL |",
     "description": "February 18-20, 2027 - Winter Nationals - Melbourne, FL |",
-    "sourceUrl": "https://aaca.org/aacanationalshowsandtourscalendar/",
-    "url": "https://aaca.org/aacanationalshowsandtourscalendar/",
+    "sourceUrl": "https://aaca.org/wp-content/uploads/2026/12/2027AACAWinterNationals_brochure.pdf",
+    "url": "https://aaca.org/wp-content/uploads/2026/12/2027AACAWinterNationals_brochure.pdf",
     "image": ""
   },
   {
@@ -4063,7 +4063,7 @@ window.CCCHR_METADATA = {
     2027
   ],
   "year": 2026,
-  "refreshedAt": "2026-12-20T15:41:45.218Z",
+  "refreshedAt": "2026-12-21T19:50:59.104Z",
   "totalEvents": 210,
   "sourceCounts": {
     "CCCHR": 171,
@@ -4072,5 +4072,5 @@ window.CCCHR_METADATA = {
     "AACA": 12,
     "AACA Local": 3
   },
-  "publishedAt": "2026-12-20T15:41:45.227Z"
+  "publishedAt": "2026-12-21T19:50:59.118Z"
 };
