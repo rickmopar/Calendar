@@ -3853,7 +3853,7 @@ window.CCCHR_METADATA = {
     2027
   ],
   "year": 2026,
-  "refreshedAt": "2026-12-30T17:40:57.330Z",
+  "refreshedAt": "2026-12-31T17:54:43.185Z",
   "totalEvents": 199,
   "sourceCounts": {
     "CCCHR": 161,
@@ -3862,5 +3862,5 @@ window.CCCHR_METADATA = {
     "AACA": 12,
     "AACA Local": 3
   },
-  "publishedAt": "2026-12-30T17:40:57.343Z"
+  "publishedAt": "2026-12-31T17:54:43.192Z"
 };
